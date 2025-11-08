@@ -1,0 +1,188 @@
+body {
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  background: radial-gradient(circle at top left, #3a0ca3, #7209b7, #4361ee, #4cc9f0);
+  color: #fff;
+}
+
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  
+    }
+
+   .header .name 
+   { 
+    font-size: 22px;
+     font-weight: bold;
+      color: #ffb703;
+text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+       cursor: pointer;
+        position: relative;
+        font-family: 'Lobster', cursive;
+   }
+
+
+.s-letter {
+  color: #ffb703;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+
+
+.full-name {
+  display: inline-block;
+  margin-left: 10px;
+  opacity: 0;
+  transform: translateX(-20px);
+  transition: all 0.5s ease;
+  color: #ffb703;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.4); 
+  font-weight: normal;
+  margin-right: 15px;
+  position: relative; 
+}
+
+.full-name.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+.snowflake {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  font-size: 12px;
+  opacity: 0.9;
+  animation: fall 3s linear forwards;
+}
+
+@keyframes fall {
+  0% { transform: translateY(0) translateX(-50%); opacity: 1; }
+  100% { transform: translateY(50px) translateX(-50%); opacity: 0; }
+}
+
+
+    .social-links {
+      display: flex;
+      gap: 20px;
+    }
+
+   .social-links a {
+  font-size: 22px;
+  text-decoration: none;
+  transition: 0.3s;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+
+.social-links a:hover {
+  transform: scale(1.2);
+  text-shadow: 0 3px 6px rgba(0,0,0,0.6);
+}
+
+    .whatsapp { color: #25D366; }
+    .facebook { color: #1877F2; }
+    .instagram { 
+      background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .telegram 
+    { color: #0088cc; }
+
+    .social-links a:hover {
+      transform: scale(1.2);
+    }
+.wrapper {
+  background: rgba(0, 0, 0, 0.12);
+  width: 350px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.wrapper-liner {
+  text-align: center; 
+  width: 100%;
+}
+.wrapper-liner input {
+  display: block;
+  background-color: rgba(0, 0, 0, 0.2);
+  color: #fff; 
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none; 
+}
+
+
+.wrapper-liner input::placeholder {
+  color: #fff;
+  opacity: 0.8;
+}
+
+.wrapper-liner button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgba(0, 0, 0, 0.2);
+  color: #fff;
+  cursor: pointer;
+}
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row-reverse;
+  margin: 15px 0;
+  font-size: 14px;
+  color: #fff;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #fff;
+}
+
+.options input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+
+.options a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.options a:hover {
+  text-decoration: underline;
+}
+.wave {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  line-height: 0;
+  z-index: -1;
+}
+
+.wave svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
